@@ -1,4 +1,6 @@
-# Sewago – Vehicle Rental (Feature2 - Booking and Booking Summary)
+# Sewago – Vehicle Rental (Complete System)
+
+> Note: Please ignore the folder "Backend-F2". Every file has already been placed in the folder "sewago-complete-integrated".
 
 ## Requirements
 - XAMPP (PHP 8.1+ and MySQL)
@@ -14,9 +16,9 @@
 5. Under MySQL, open Admin
 6. A new tab is opened for local hosting
 7. Click on import
-8. Import the schema file (Schema_ain.sql)
+8. Import the both schema files that's located in the SQL folder
 9. Ensure that the database runs with no issue
-10. Open new tab and type out the link http://localhost/sewago/index.php
+10. Open new tab and type out the link http://localhost/sewago-complete-integrated/frontend/lr1%20-%20home%20html.html
 
 
 ## Back-end structure
@@ -29,7 +31,7 @@
 
 
 ## Flow
-Vehicle Booking Form (book.php) → HTTP POST Request → Server-Side Input & Date Validation → SQL INSERT Query → MySQL Database (bookings) → Session Booking ID Storage → Booking Summary (summary.php) → Select Payment Method → Confirmation Modal (payment-confirm.js) → AJAX POST (confirm_payment.php) → MySQL Transaction (payments & bookings update) → Booking Confirmed
+
 
 ## Security
 Security
