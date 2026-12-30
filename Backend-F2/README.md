@@ -1,7 +1,7 @@
 # Sewago – Vehicle Rental (Feature2 - Booking and Booking Summary)
-```
-Note: This is only the backend features for booking and not the full system. For the  complete system, go to [here](https://github.com/TanAngelica/SewaGo-WP-Assignment/tree/main/sewago-complete-integrated)
-```
+
+> Note: This is only the backend features for booking and not the full system. For the  complete system, go to [here](https://github.com/TanAngelica/SewaGo-WP-Assignment/tree/main/sewago-complete-integrated)
+
 
 ## Requirements
 - XAMPP (PHP 8.1+ and MySQL)
