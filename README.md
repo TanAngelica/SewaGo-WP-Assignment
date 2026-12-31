@@ -18,7 +18,7 @@
 7. Click on import
 8. Import the both schema files that's located in the SQL folder
 9. Ensure that the database runs with no issue
-10. Open new tab and type out the link http://localhost/sewago-complete-integrated/frontend/lr1%20-%20home%20html.html
+10. Open new tab and type out the link http://localhost/sewago-complete-integrated/frontend/home.html
 
 
 ## Back-end structure
